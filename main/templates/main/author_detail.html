@@ -1,0 +1,12 @@
+<h1>{{ author.name }}</h1>
+<p>Umur: {{ author.age }} | Email: {{ author.email }}</p>
+
+<h2>Buku</h2>
+<ul>
+  {% for book in books %}
+    <li>{{ book.title }} - Rp{{ book.price }}</li>
+  {% empty %}
+    <li>Belum ada buku.</li>
+  {% endfor %}
+</ul>
+<a href="{% url 'author_list' %}">Kembali</a>
